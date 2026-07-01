@@ -1,0 +1,806 @@
+canonical_identifier: bkk:krp/KR6s0088/T/v1
+canonical_location: https://kanripo.org/bkk/KR6s0088/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大唐內典錄
+  identifiers:
+    krp: KR6s0088
+    cbeta: T55n2149
+    cbeta_old_id: T55n2149
+    authorityid: CA0000684
+    json_key: T2149
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2149.xml
+    old_id: T55n2149
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0088_000-T.yaml, hash: 'sha256:e4687521e33f05ec596947868f7ead1cf44e4609d34dc6655b10786e9347a039'}
+  - {seq: 1, filename: KR6s0088_001-T.yaml, hash: 'sha256:3d9a4b73f4d5c7b798de9057086dd3c7d0143530c0ab30f2d0d03cbc71f24c93'}
+  - {seq: 2, filename: KR6s0088_002-T.yaml, hash: 'sha256:b82124092520a7dfc05af39f786b313a9c0c27ffbb5347dba034060c14b2974e'}
+  - {seq: 3, filename: KR6s0088_003-T.yaml, hash: 'sha256:1d29753889c918edf29b36ea643a505fe5470118bcc838a2b375f8900bd88117'}
+  - {seq: 4, filename: KR6s0088_004-T.yaml, hash: 'sha256:364df404dc4adf4216d29b14da571b77138bf8ddd1afcaeceaa71c465b33b88b'}
+  - {seq: 5, filename: KR6s0088_005-T.yaml, hash: 'sha256:f2dba93e24f7eac782b6b218f987ef194d91f813cf56c0fd9cf2da10b4d164df'}
+  - {seq: 6, filename: KR6s0088_006-T.yaml, hash: 'sha256:146859a324d9600732df717544867dd4a644ce65fb140db54dfe6fc768c15929'}
+  - {seq: 7, filename: KR6s0088_007-T.yaml, hash: 'sha256:9bd7bbc1f98bd4576805e4f1251ed031c832b23b3a3fa77c675c6600251dbfef'}
+  - {seq: 8, filename: KR6s0088_008-T.yaml, hash: 'sha256:3333e72ca1e7efb4e17273ac8c7d9d47d538ba5653b02c485fc6dd56622bda42'}
+  - {seq: 9, filename: KR6s0088_009-T.yaml, hash: 'sha256:3fee1aa338130203fa04d81ea6ce6c3a0478c56e4be7012d71dcd4d7ea38b30b'}
+  - {seq: 10, filename: KR6s0088_010-T.yaml, hash: 'sha256:71231907e792ad45ac40e7d4ccb34bf9bf31824af1e4d8f93976ff617f9a6b82'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0088_000-T.markers.yaml, hash: 'sha256:4a86cb27e3e1bbff6cb3f46e384f08dcf66888c2ebd055d78bc4a2ce7f78ff13'}
+  - {seq: 1, role: markers, filename: assets/KR6s0088_001-T.markers.yaml, hash: 'sha256:aa4daaeba80c4101604d46af59befee5e57144b9dec94ebe44d358c214175e1c'}
+  - {seq: 2, role: markers, filename: assets/KR6s0088_002-T.markers.yaml, hash: 'sha256:0269ddfef33d05da7c5dd895cd9ef01ef2809ada17efb3ef1c0f6e003b28c7a3'}
+  - {seq: 3, role: markers, filename: assets/KR6s0088_003-T.markers.yaml, hash: 'sha256:4b538a198a11743ed1e3377ad8c779163a189b1f40d2a828b6f681e156935096'}
+  - {seq: 4, role: markers, filename: assets/KR6s0088_004-T.markers.yaml, hash: 'sha256:15bb6c492b4f0a661a0eb4e51635b10ff3d5c8bdacb534e5d2f5802024f00c65'}
+  - {seq: 5, role: markers, filename: assets/KR6s0088_005-T.markers.yaml, hash: 'sha256:07ef4fc5faf34fc069d3ecb90d93a46d747616f6a9da4ef371ba470a2f834ff6'}
+  - {seq: 6, role: markers, filename: assets/KR6s0088_006-T.markers.yaml, hash: 'sha256:169c2eb73f593ebdeaf7e8da32fcec13aa5b05e6b7e4039c3d386e379c00997f'}
+  - {seq: 7, role: markers, filename: assets/KR6s0088_007-T.markers.yaml, hash: 'sha256:18ab7814fa6838ac6e5b9da4ad26161a912499bc41b1991ac2e31a141c3975fc'}
+  - {seq: 8, role: markers, filename: assets/KR6s0088_008-T.markers.yaml, hash: 'sha256:1340fe0d3c07aca80d15ac12f356eebde4389690871b1f03bfcaa8f27ebc9c07'}
+  - {seq: 9, role: markers, filename: assets/KR6s0088_009-T.markers.yaml, hash: 'sha256:6b969fcc4aadcbe1b2a6393cea41e691d6407c759733b68e116e7247bb3f887e'}
+  - {seq: 10, role: markers, filename: assets/KR6s0088_010-T.markers.yaml, hash: 'sha256:d7ce65f9fb0242143067354de2c7359866c41918c0c3965a282868f727ca86cb'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6s0088_T_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 大唐內典錄序
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0088_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7894
+  label: 大唐內典錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0088_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 1 歷代眾經傳譯所從錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0088_T_001-mulu-2
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0088_T_001-mulu-3
+    span:
+    - body
+    - 1079
+    - 1079
+  label: 1 後漢傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0088_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 20228
+  label: 大唐內典錄卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0088_T_002-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0088_T_002-mulu-2
+    span:
+    - body
+    - 27
+    - 27
+  label: 2 前魏朝曹氏傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0088_T_002-mulu-3
+    span:
+    - body
+    - 1384
+    - 1384
+  label: 3 南吳孫氏傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0088_T_002-mulu-4
+    span:
+    - body
+    - 6891
+    - 6891
+  label: 4 西晉朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6s0088_T_002-mulu-5
+    span:
+    - body
+    - 15765
+    - 15765
+  label: 4 西晉朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 15288
+  label: 大唐內典錄卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-mulu-2
+    span:
+    - body
+    - 31
+    - 31
+  label: 5 東晉朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-mulu-3
+    span:
+    - body
+    - 6092
+    - 6092
+  label: 6 前後二秦傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-mulu-4
+    span:
+    - body
+    - 8621
+    - 8621
+  label: 7 後秦傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-mulu-5
+    span:
+    - body
+    - 12661
+    - 12661
+  label: 8 西秦乞伏氏傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6s0088_T_003-mulu-6
+    span:
+    - body
+    - 13468
+    - 13468
+  label: 9 北涼沮渠氏傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 16747
+  label: 大唐內典錄卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-mulu-2
+    span:
+    - body
+    - 31
+    - 31
+  label: 10 宋朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-mulu-3
+    span:
+    - body
+    - 5601
+    - 5601
+  label: 11 前齊朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-mulu-4
+    span:
+    - body
+    - 7889
+    - 7889
+  label: 12 梁朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-mulu-5
+    span:
+    - body
+    - 12439
+    - 12439
+  label: 13 後魏元氏翻傳佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6s0088_T_004-mulu-6
+    span:
+    - body
+    - 16218
+    - 16218
+  label: 14 後齊高氏傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 16074
+  label: 大唐內典錄卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 之五
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-2
+    span:
+    - body
+    - 29
+    - 29
+  label: 15 後周宇文氏傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-3
+    span:
+    - body
+    - 2600
+    - 2600
+  label: 16 陳朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-4
+    span:
+    - body
+    - 3902
+    - 3902
+  label: 17 隋朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-5
+    span:
+    - body
+    - 11762
+    - 11762
+  label: 18 皇朝傳譯佛經錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-6
+    span:
+    - body
+    - 15219
+    - 15219
+  label: 陳朝傳譯佛經錄第十六之餘
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-7
+    span:
+    - body
+    - 15219
+    - 15219
+  label: 眾經目錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6s0088_T_005-mulu-8
+    span:
+    - body
+    - 15439
+    - 15439
+  label: 隋朝傳譯佛經錄第十七之餘
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 10468
+  label: 大唐內典錄卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 2 歷代翻本單重人代存亡錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-mulu-2
+    span:
+    - body
+    - 8
+    - 8
+  label: 歷代大乘藏經翻本單重傳譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-mulu-3
+    span:
+    - body
+    - 25
+    - 25
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-mulu-4
+    span:
+    - body
+    - 719
+    - 719
+  label: 大乘經單重翻本并譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-mulu-5
+    span:
+    - body
+    - 8741
+    - 8741
+  label: 大乘律單重翻本并譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6s0088_T_006-mulu-6
+    span:
+    - body
+    - 9116
+    - 9116
+  label: 大乘論單重翻本并譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 6046
+  label: 大唐內典錄卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 歷代小乘藏經翻本單重傳譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-mulu-2
+    span:
+    - body
+    - 25
+    - 25
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-mulu-3
+    span:
+    - body
+    - 701
+    - 701
+  label: 小乘經單重翻本并譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-mulu-4
+    span:
+    - body
+    - 3877
+    - 3877
+  label: 小乘律本譯有無錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-mulu-5
+    span:
+    - body
+    - 4417
+    - 4417
+  label: 小乘論單重本
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6s0088_T_007-mulu-6
+    span:
+    - body
+    - 5141
+    - 5141
+  label: 賢聖集傳錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 6924
+  label: 大唐內典錄卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 3 歷代眾經見入藏錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-2
+    span:
+    - body
+    - 18
+    - 18
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-3
+    span:
+    - body
+    - 727
+    - 727
+  label: 大乘經一譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-4
+    span:
+    - body
+    - 2390
+    - 2390
+  label: 大乘經重翻
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-5
+    span:
+    - body
+    - 3943
+    - 3943
+  label: 小乘經一譯
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-6
+    span:
+    - body
+    - 4656
+    - 4656
+  label: 小乘經重翻
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-7
+    span:
+    - body
+    - 5242
+    - 5242
+  label: 小乘律
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-8
+    span:
+    - body
+    - 5570
+    - 5570
+  label: 大乘論
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-9
+    span:
+    - body
+    - 6154
+    - 6154
+  label: 小乘論
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6s0088_T_008-mulu-10
+    span:
+    - body
+    - 6514
+    - 6514
+  label: 賢聖集傳
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 12846
+  label: 大唐內典錄卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-1
+    span:
+    - body
+    - 8
+    - 8
+  label: 4 歷代眾經舉要轉讀錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-2
+    span:
+    - body
+    - 19
+    - 19
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-3
+    span:
+    - body
+    - 686
+    - 686
+  label: 大乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-4
+    span:
+    - body
+    - 7252
+    - 7252
+  label: 大乘律
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-5
+    span:
+    - body
+    - 7606
+    - 7606
+  label: 大乘論
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-6
+    span:
+    - body
+    - 8935
+    - 8935
+  label: 小乘經
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-7
+    span:
+    - body
+    - 10734
+    - 10734
+  label: 小乘律
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-8
+    span:
+    - body
+    - 11352
+    - 11352
+  label: 小乘論
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6s0088_T_009-mulu-9
+    span:
+    - body
+    - 11995
+    - 11995
+  label: 賢聖集錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 16751
+  label: 大唐內典錄卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-mulu-1
+    span:
+    - body
+    - 74
+    - 74
+  label: 5 歷代眾經有目闕本錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-mulu-2
+    span:
+    - body
+    - 378
+    - 378
+  label: 6 歷代道俗述作注解錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-mulu-3
+    span:
+    - body
+    - 6245
+    - 6245
+  label: 7 歷代諸經支流陳化錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-mulu-4
+    span:
+    - body
+    - 6801
+    - 6801
+  label: 8 歷代所出疑偽經論錄
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-mulu-5
+    span:
+    - body
+    - 8933
+    - 8933
+  label: 9 歷代所出眾經錄目
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6s0088_T_010-mulu-6
+    span:
+    - body
+    - 11324
+    - 11324
+  label: 10 歷代眾經應感興敬錄
+  type: mulu
+  level: 1
+hash: sha256:0c32ca97b0ba57cd31b4c08f42046b0b0e9e65d0a22315219aaff11448c48562
