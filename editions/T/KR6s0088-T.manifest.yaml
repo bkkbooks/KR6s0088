@@ -19,7 +19,7 @@ metadata:
     short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6s0088_000-T.yaml, hash: 'sha256:e4687521e33f05ec596947868f7ead1cf44e4609d34dc6655b10786e9347a039'}
+  - {seq: 0, filename: KR6s0088_000-T.yaml, hash: 'sha256:e9a7fe26c05727357549f597affe2c1b3dcdfbb3ada9e44806f38fd30156f32e'}
   - {seq: 1, filename: KR6s0088_001-T.yaml, hash: 'sha256:3d9a4b73f4d5c7b798de9057086dd3c7d0143530c0ab30f2d0d03cbc71f24c93'}
   - {seq: 2, filename: KR6s0088_002-T.yaml, hash: 'sha256:b82124092520a7dfc05af39f786b313a9c0c27ffbb5347dba034060c14b2974e'}
   - {seq: 3, filename: KR6s0088_003-T.yaml, hash: 'sha256:1d29753889c918edf29b36ea643a505fe5470118bcc838a2b375f8900bd88117'}
@@ -31,7 +31,7 @@ assets:
   - {seq: 9, filename: KR6s0088_009-T.yaml, hash: 'sha256:3fee1aa338130203fa04d81ea6ce6c3a0478c56e4be7012d71dcd4d7ea38b30b'}
   - {seq: 10, filename: KR6s0088_010-T.yaml, hash: 'sha256:71231907e792ad45ac40e7d4ccb34bf9bf31824af1e4d8f93976ff617f9a6b82'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0088_000-T.markers.yaml, hash: 'sha256:4a86cb27e3e1bbff6cb3f46e384f08dcf66888c2ebd055d78bc4a2ce7f78ff13'}
+  - {seq: 0, role: markers, filename: assets/KR6s0088_000-T.markers.yaml, hash: 'sha256:a2119a1525e9e8a440524d93f8ea5442ac1c576d0abee15348efae8b5aa32e79'}
   - {seq: 1, role: markers, filename: assets/KR6s0088_001-T.markers.yaml, hash: 'sha256:aa4daaeba80c4101604d46af59befee5e57144b9dec94ebe44d358c214175e1c'}
   - {seq: 2, role: markers, filename: assets/KR6s0088_002-T.markers.yaml, hash: 'sha256:0269ddfef33d05da7c5dd895cd9ef01ef2809ada17efb3ef1c0f6e003b28c7a3'}
   - {seq: 3, role: markers, filename: assets/KR6s0088_003-T.markers.yaml, hash: 'sha256:4b538a198a11743ed1e3377ad8c779163a189b1f40d2a828b6f681e156935096'}
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0088_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大唐內典錄序
@@ -803,4 +803,4 @@ table_of_contents:
   label: 10 歷代眾經應感興敬錄
   type: mulu
   level: 1
-hash: sha256:0c32ca97b0ba57cd31b4c08f42046b0b0e9e65d0a22315219aaff11448c48562
+hash: sha256:ef57c690c5501055b706f34b1c0408da5a887ca35756d15e73f7c4c78499e822

@@ -42,7 +42,7 @@ editions:
 - short: T
 assets:
   parts:
-  - {seq: 0, filename: KR6s0088_000.yaml, hash: 'sha256:404341829eed3f2229a6e3074efd2d0c7cdeb5637fe63d19b3c9da70ae340ce9'}
+  - {seq: 0, filename: KR6s0088_000.yaml, hash: 'sha256:c378087ba0fb06254ce8f49faa1d138ce4b1017f7a5ae44e38958c4efa68a179'}
   - {seq: 1, filename: KR6s0088_001.yaml, hash: 'sha256:263eeda597fd5a21daef51f8f35ad3d72d437551ac39b36116ab222aab795264'}
   - {seq: 2, filename: KR6s0088_002.yaml, hash: 'sha256:9d76afb9d7ebc40e028fd0b6686099553772f064ac01912417c66024bfec0804'}
   - {seq: 3, filename: KR6s0088_003.yaml, hash: 'sha256:4119d6d7ede6d5f02daa850a24df208a0295bff6ab4ad89d1d9a281dcd9e5d71'}
@@ -54,7 +54,7 @@ assets:
   - {seq: 9, filename: KR6s0088_009.yaml, hash: 'sha256:46f3db5cb0d0e0c4c0495ddff8a408839eb21e744c9264804586f7334da5b285'}
   - {seq: 10, filename: KR6s0088_010.yaml, hash: 'sha256:cac67ee995de5c4c94dbc9e39ba88d43df3d5716ae06ae767dc9a1a7ec4b7b0b'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6s0088_000.markers.yaml, hash: 'sha256:96a2b3258934fd5336c1cd3447c3242cc4c4f83397109c4c8235ed9a39f41ed6'}
+  - {seq: 0, role: markers, filename: assets/KR6s0088_000.markers.yaml, hash: 'sha256:9412371962b2dcbd68af60f43372237d5685223208afd27828626554c01fe0f0'}
   - {seq: 1, role: markers, filename: assets/KR6s0088_001.markers.yaml, hash: 'sha256:91d5c990b07106e940f5ebe7cdff4a12ec5edd953fdd2396ec0499e840965300'}
   - {seq: 2, role: markers, filename: assets/KR6s0088_002.markers.yaml, hash: 'sha256:f623790fab1d255691046736016139e10bc13af936f987a47abf7bbad5f21e8b'}
   - {seq: 3, role: markers, filename: assets/KR6s0088_003.markers.yaml, hash: 'sha256:29a62b1cff4e9a446e324b74739751223caccc4c12aea7015238b9dc2bae6318'}
@@ -70,7 +70,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6s0088_T_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 大唐內典錄序
@@ -826,7 +826,7 @@ table_of_contents:
   label: 10 歷代眾經應感興敬錄
   type: mulu
   level: 1
-hash: sha256:4880e81bbb8b6add1e5384ce8cf9e29341a48f5f98e4e0652e391c3727e4b53e
+hash: sha256:9396b03bf00eb9ea283b6082d473082a330530ef439d7bdbc3102b6efba9d347
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
